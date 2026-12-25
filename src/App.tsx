@@ -27,7 +27,7 @@ function AppHeader({
         <span className="brand-copy"><strong>シフトノート</strong><small>サンプルサロン</small></span>
       </a>
       <div className="product-price" data-product-id="shift-management" data-product-name="シフト管理">
-        <span>基本料金</span><strong>80,000円（税別）</strong>
+        <span>基本料金</span><strong>150,000円〜（税別）</strong>
         <small>基本料金です。機能追加・個別カスタマイズは別途お見積りとなります。</small>
         <div className="price-links">
           <a href="https://apurihp-production-edf3.up.railway.app/?items=shift-management">概算見積りを見る</a>
